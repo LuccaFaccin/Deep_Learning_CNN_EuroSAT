@@ -1,0 +1,26 @@
+{
+    "resnet18_frozen": {
+        "best_val_accuracy": 0.9454320987654321,
+        "best_val_loss": 0.15919248522615728,
+        "training_time_minutes": 6.799911598364512,
+        "trainable_parameters": 5130
+    },
+    "resnet18_finetuned": {
+        "best_val_accuracy": 0.9728395061728395,
+        "best_val_loss": 0.08265642022645033,
+        "test_accuracy": 0.977037037037037,
+        "test_macro_f1": 0.9761507925663333,
+        "training_time_minutes": 5.85039119720459,
+        "trainable_parameters": 8398858,
+        "total_parameters": 11181642
+    },
+    "mobilenetv3_finetuned": {
+        "best_val_accuracy": 0.9637037037037037,
+        "best_val_loss": 0.11059203738507666,
+        "test_accuracy": 0.9664197530864198,
+        "test_macro_f1": 0.9648922312681645,
+        "training_time_minutes": 6.753249418735504,
+        "trainable_parameters": 657546,
+        "total_parameters": 1528106
+    }
+}
