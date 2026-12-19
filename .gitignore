@@ -1,0 +1,16 @@
+# Dataset
+data/
+
+# Trained models
+checkpoints/
+
+# Python environments
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
