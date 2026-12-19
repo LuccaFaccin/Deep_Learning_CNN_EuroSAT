@@ -1,0 +1,11 @@
+{
+    "model": "BaselineCNN",
+    "parameters": 94538,
+    "epochs_trained": 15,
+    "best_validation_loss": 0.4807479488702468,
+    "best_validation_accuracy": 0.8286419753086419,
+    "test_accuracy": 0.8395061728395061,
+    "test_macro_f1": 0.8316929875533748,
+    "training_time_minutes": 2.5989415367444355,
+    "seed": 42
+}
